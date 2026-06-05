@@ -1,8 +1,10 @@
 from flask import Flask, request, jsonify
+from flask_cors import CORS
 import re
 import math
 
 app = Flask(__name__)
+CORS(app)
 
 HEX_PATTERN = re.compile(r'^#[0-9A-Fa-f]{6}$')
 
